@@ -1,3 +1,5 @@
+If you want to use heat-set threaded inserts go to "Frames with heat-set inserts" folder.
+
 Print:
 
 1x End_frame_Right.stl
