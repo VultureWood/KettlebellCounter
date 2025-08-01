@@ -1,0 +1,14 @@
+You will need following things (unless you want to change some stuff in "KettlebellCounter.f3d"):
+    1. Heat-set inserts (M - what screw goes into, L - length of insert, OD - outside diameter):
+        - M3xL4xOD4.2 X 14 (All used in Main Frame)
+        - M3xL3xOD4.2 X 20 (8 used in Wired controller, 12 used in Judge remote controller)
+        - 1/4-20 UNCxL8xOD8 X 1 (used in Main Frame as a mount for camera stand)
+    2. Screws:
+        - M3x6 (at least 16 for controllers)
+        - M3x10 (or longer/shorter for other stuff, I used mostly 6/8/10mm screws)
+
+If you have some kind of AMS there is text on controllers that can be filled with other color filament in slicer software (-0.01mm engraving), if you don't have an option to change filament during printing you can change in "KettlebellCounter.f3d" engraving to be deeper
+
+Print Main frame parts as stated in Mechanics\Frame_and_mounting_instructions\Readme_3D_print.txt
+
+Print controllers as you want, I used standard settings for Bambu Machine (0.4mm nozzle, 0.2 layer height, 3 walls).
